@@ -1,7 +1,7 @@
 # P1 Practice Log: Python Environments, Packages and `requests`
 
 
-**Author:** Muhammad Nadeem | **Day:** `P1` | **Date:** `04-12-2026` | **Hours:** `8`
+**Author:** Muhammad Nadeem | **Day:** `P1` | **Date:** `04-12-2026` | **Hours:** `4`
 
 ---
 
